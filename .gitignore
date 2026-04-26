@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Local Codex/runtime files
+.codex/state/
+.codex/logs/
+CODEX.local.md
+
+# LaTeX/Pandoc build intermediates
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.nav
+*.out
+*.snm
+*.toc
+*.vrb
+*.synctex.gz
+*.run.xml
+*-blx.bib
+
+# Manuscripts and generated review reports
+papers/*
+!papers/.gitkeep
+review_reports/*
+!review_reports/.gitkeep

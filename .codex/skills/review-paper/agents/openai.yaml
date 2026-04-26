@@ -1,0 +1,7 @@
+interface:
+  display_name: "Review Paper"
+  short_description: "Academic manuscript referee reports."
+  default_prompt: "Use $review-paper to review a manuscript in papers/ and produce Markdown plus PDF outputs."
+
+policy:
+  allow_implicit_invocation: true
